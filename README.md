@@ -68,4 +68,4 @@ bakers/
 
 ## Author
 
-**Ismail Shah** — [GitHub](https://github.com/ismailshah-dev) • [ismailalishah2007@gmail.com](mailto:ismailalishah2007@gmail.com)
+**Ismail Shah** — [GitHub](https://github.com/ismailshah-dev) • [cyborn2k7@gmail.com](mailto:cyborn2k7@gmail.com)
